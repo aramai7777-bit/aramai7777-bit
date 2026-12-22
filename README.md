@@ -63,10 +63,6 @@ const anas = {
   <img src="https://streak-stats.demolab.com?user=aramai7777-bit&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aramai7777-bit&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" />
-</p>
-
 ---
 
 <div align="center">
