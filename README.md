@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=ANAS%20MOHAMED&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Front-End%20Developer&descAlignY=60&descSize=16" width="100%" alt="Anas Mohamed" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=ANAS%20MOHAMED&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Front-End%20Developer&descAlignY=60&descSize=16" width="100%" alt="Anas Mohamed" /> <a href="https://aramai7777-bit.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-17547A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 
 <a href="https://github.com/aramai7777-bit"><img src="https://img.shields.io/badge/GitHub-aramai7777--bit-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
