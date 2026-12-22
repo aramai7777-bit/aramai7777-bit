@@ -48,7 +48,7 @@ const anas = {
 | **[Quran Recitations](https://github.com/aramai7777-bit/QURAN--3)** | Read the Quran and listen to top reciters. Next.js + React. | [Demo](https://quran-3-h79n-nine.vercel.app) |
 | **[Monthly Expense Tracker](https://github.com/aramai7777-bit/expense-app7777)** | Arabic app for tracking income, spending and the monthly balance. | [Demo](https://expense-app7777.vercel.app) |
 | **[Catopia](https://github.com/aramai7777-bit/catopia-main)** | Team website about cats, built with HTML and CSS. | — |
-| **[Math Puzzle Games](https://github.com/aramai7777-bit/puzzle)** | Browser games for mental math, number patterns and magic squares. | — |
+| **[Math Puzzle Games](https://github.com/aramai7777-bit/puzzle)** | Browser games for mental math, number patterns and magic squares. | [Demo](https://puzzle-ilearn2.vercel.app) |
 
 ---
 
