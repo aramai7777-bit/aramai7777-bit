@@ -64,7 +64,7 @@ const anas = {
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aramai7777-bit&theme=algolia&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub trophies" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aramai7777-bit&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" />
 </p>
 
 ---
